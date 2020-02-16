@@ -4,7 +4,7 @@ import pymanga
 pymanga.series('148031') # this id leads to Still Sick by akashi
 ```
 
-**Series data formatting: Series data is returned in the form of a dictionary, containing (almost) all information from the series' page on mangaupdates.**
+**Series data formatting:** Series data is returned in the form of a dictionary, containing (almost) all information from the series' page on mangaupdates.
 ```js
 { 'anime_chapters': 'N/A',
   'artists': [{'id': '39846', 'name': 'Akashi'}],
