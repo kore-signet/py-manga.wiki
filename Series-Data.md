@@ -25,9 +25,7 @@ pymanga.series('148031') # this id leads to Still Sick by akashi
                   {'category': 'Office Worker/s', 'score': ' 6 (6,0)'}],
   'category_recs': [ {'id': '140626', 'name': 'Stand by me Kakuemon'},
                      {'id': '148554', 'name': 'Girl♡Girls'},
-                     { 'id': '159318',
-                       'name': 'Chuunen no Buchou to Chuunen no '
-                               'Yukinoshita-san'},
+                     { 'id': '159318','name': 'Chuunen no Buchou to Chuunen no Yukinoshita-san'},
                      {'id': '140595', 'name': 'Buchou no Nyanko'},
                      {'id': '124755', 'name': 'Ai to Ao no Kyoukai'}],
   'completely_scanlated': 'No',
