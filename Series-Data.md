@@ -28,7 +28,7 @@ pymanga.series('148031') # this id leads to Still Sick by akashi
                      { 'id': '159318','name': 'Chuunen no Buchou to Chuunen no Yukinoshita-san'},
                      {'id': '140595', 'name': 'Buchou no Nyanko'},
                      {'id': '124755', 'name': 'Ai to Ao no Kyoukai'}],
-  'completely_scanlated': 'No',
+  'completely_scanlated': 'False',
   'description': 'Shimizu Makoto, a well-paid R&D lead for an industrial firm, has a secret: she draws and sells GL doujinshi as a hobby! But when her sweet summery colleague, Maekawa, accidentally enters her forbidden world of girls who like other girls, Shimizu has to face some serious realisations… And deal with just how much of a weirdo Maekawa really is!\n',
   'english_publisher': {'id': '234', 'name': 'TokyoPop'},
   'forum': { 'link': 'https://www.mangaupdates.com/topics.php?fid=147111',
