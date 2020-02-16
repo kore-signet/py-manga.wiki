@@ -1,0 +1,1 @@
+Welcome to the py-manga wiki :D
