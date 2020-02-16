@@ -8,7 +8,7 @@ pymanga.search('still sick')
 Search data is returned in the form of a dictionary, containing the results for new releases, series, scanlators and authors.
 
 (query: 'still sick'. results truncated for brevity)
-```py
+```json
 { 'authors': [ { 'genres': [ 'Action',
                              'Comedy',
                              'Josei',
