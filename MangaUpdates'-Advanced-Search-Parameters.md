@@ -1,7 +1,7 @@
 separator is _
 
 ## order by
-  field 'order_by'
+  field 'orderby'
   values:
     - 'title'
     - 'rating'
