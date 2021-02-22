@@ -1,4 +1,3 @@
-# List of all MangaUpdates' Genres
   - 'Action'
   - 'Adult'
   - 'Adventure'
